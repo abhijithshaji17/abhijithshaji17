@@ -11,7 +11,7 @@
 ## About Me👤 
 I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors in Computer Science specialised with AI & Data Science. With a keen interest and undying urge to learn, grow and a passion to connect... I'm always up to something or the other! Ping me and watch me sprouting, bit by commit 🤩.  
 
-## Tech Stack🤖
+## Techtionary📖
 <div>
   <img src="icons/html.png" alt="html" width="40" height="40" style="vertical-align:middle;" />
   <img src="icons/css.png" alt="css" width="40" height="40" style="vertical-align:middle;" />
