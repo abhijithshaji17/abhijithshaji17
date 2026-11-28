@@ -13,48 +13,48 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
 
 ## Techtionary📖
 <div>
-  <img src="icons/html.png" alt="html" width="40" height="40" style="vertical-align:middle;" />
-  <img src="icons/css.png" alt="css" width="40" height="40" style="vertical-align:middle;" />
-  <img src="icons/js.png" alt="JS" width="40" height="40" style="vertical-align:middle;" />
-  <img src="icons/python.png" alt="Python" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/C.png" alt="C" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/C++.png" alt="C++" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/java.png" alt="Java" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/dart.png" alt="dart" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/flutter.png" alt="flutter" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/html.png?v=1" alt="html" width="40" height="40" style="vertical-align:middle;" />
+  <img src="icons/css.png?v=1" alt="css" width="40" height="40" style="vertical-align:middle;" />
+  <img src="icons/js.png?v=1" alt="JS" width="40" height="40" style="vertical-align:middle;" />
+  <img src="icons/python.png?v=1" alt="Python" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/C.png?v=1" alt="C" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/C++.png?v=1" alt="C++" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/java.png?v=1" alt="Java" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/dart.png?v=1" alt="dart" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/flutter.png?v=1" alt="flutter" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <br>
-  <img src="icons/typescript.png" alt="typescript" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
-  <img src="icons/react.png" alt="react" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
-  <img src="icons/shadcn.png" alt="shadcn" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
-  <img src="icons/tailwind.png" alt="tailwind" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
-  <img src="icons/nodejs.png" alt="nodejs" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/typescript.png?v=1" alt="typescript" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/react.png?v=1" alt="react" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/shadcn.png?v=1" alt="shadcn" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/tailwind.png?v=1" alt="tailwind" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/nodejs.png?v=1" alt="nodejs" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <br>
-  <img src="icons/mysql.png" alt="MySQL" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/postgresql.png" alt="PostgreSQL" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/mdb.png" alt="MongoDB" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/mysql.png?v=1" alt="MySQL" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/postgresql.png?v=1" alt="PostgreSQL" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/mdb.png?v=1" alt="MongoDB" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
-  <img src="icons/vercel.png" alt="vercel" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/firebase.png" alt="firebase" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/streamlit.png" alt="streamlit" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/netlify.png" alt="netlify" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/cloudflare.png" alt="cloudflare" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/vercel.png?v=1" alt="vercel" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/firebase.png?v=1" alt="firebase" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/streamlit.png?v=1" alt="streamlit" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/netlify.png?v=1" alt="netlify" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/cloudflare.png?v=1" alt="cloudflare" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
-  <img src="icons/vscode.png" alt="vscode" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/bash.png" alt="bash" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/antigravity.png" alt="Antigravity" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/vscode.png?v=1" alt="vscode" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/bash.png?v=1" alt="bash" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/antigravity.png?v=1" alt="Antigravity" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
-  <img src="icons/GPTpng.png" alt="ChatGPT" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/claude.png" alt="Claude" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/gemini.png" alt="Gemini" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/aistud.png" alt="aistud" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/flow.png" alt="flow" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/GPTpng.png?v=1" alt="ChatGPT" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/claude.png?v=1" alt="Claude" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/gemini.png?v=1" alt="Gemini" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/aistud.png?v=1" alt="aistud" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/flow.png?v=1" alt="flow" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
-  <img src="icons/canva.png" alt="canva" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/figma.png" alt="figma" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/lightroom.png" alt="lightroom" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/snapseed.png" alt="snapseed" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
-  <img src="icons/capcut.png" alt="capcut" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/edits.png" alt="edits" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/canva.png?v=1" alt="canva" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/figma.png?v=1" alt="figma" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/lightroom.png?v=1" alt="lightroom" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
+  <img src="icons/snapseed.png?v=1" alt="snapseed" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/capcut.png?v=1" alt="capcut" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/edits.png?v=1" alt="edits" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
 </div>
 
 ## Overall Stats📈
