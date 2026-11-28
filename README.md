@@ -25,6 +25,7 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <br>
   <img src="icons/typescript.png" alt="typescript" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <img src="icons/react.png" alt="react" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
+  <img src="icons/shadcn.png" alt="shadcn" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <img src="icons/tailwind.png" alt="tailwind" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <img src="icons/nodejs.png" alt="nodejs" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <br>
