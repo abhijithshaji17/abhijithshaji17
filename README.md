@@ -34,12 +34,19 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <br>
   <img src="icons/vercel.png" alt="vercel" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/firebase.png" alt="firebase" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/streamlit.png" alt="streamlit" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/netlify.png" alt="netlify" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/cloudflare.png" alt="cloudflare" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <br>
+  <img src="icons/vscode.png" alt="vscode" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/bash.png" alt="bash" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/antigravity.png" alt="Antigravity" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
   <img src="icons/GPTpng.png" alt="ChatGPT" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/claude.png" alt="Claude" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/gemini.png" alt="Gemini" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/antigravity.png" alt="Antigravity" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/aistud.png" alt="aistud" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/flow.png" alt="flow" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
   <img src="icons/canva.png" alt="canva" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/figma.png" alt="figma" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
