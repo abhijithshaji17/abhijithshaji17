@@ -22,7 +22,7 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <img src="icons/java.png?v=1" alt="Java" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/dart.png?v=1" alt="dart" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/flutter.png?v=1" alt="flutter" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/php.png?v=1" alt="php" width="40" height="40" style="margin-right:6px; border-radius: 20px; vertical-align:middle;" />
+  <img src="icons/php.png?v=2" alt="php" width="40" height="40" style="margin-right:6px; border-radius: 20px; vertical-align:middle;" />
   <br>
   <img src="icons/typescript.png?v=1" alt="typescript" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <img src="icons/react.png?v=1" alt="react" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
@@ -33,20 +33,20 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <img src="icons/mysql.png?v=1" alt="MySQL" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/postgresql.png?v=1" alt="PostgreSQL" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/mdb.png?v=1" alt="MongoDB" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/supabase.png?v=1" alt="supabase" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/supabase.png?v=2" alt="supabase" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
   <img src="icons/vercel.png?v=1" alt="vercel" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/firebase.png?v=1" alt="firebase" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/streamlit.png?v=1" alt="streamlit" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/netlify.png?v=1" alt="netlify" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/cloudflare.png?v=1" alt="cloudflare" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/aws.png?v=1" alt="aws" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/gcp.png?v=1" alt="gcp" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/aws.png?v=2" alt="aws" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/gcp.png?v=2" alt="gcp" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
   <img src="icons/vscode.png?v=1" alt="vscode" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/bash.png?v=1" alt="bash" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/jupyternote.png?v=1" alt="jupyternote" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/colab.png?v=1" alt="colab" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/colab.png?v=2" alt="colab" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/antigravity.png?v=1" alt="Antigravity" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
   <img src="icons/GPTpng.png?v=1" alt="ChatGPT" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
