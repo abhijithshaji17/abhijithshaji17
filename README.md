@@ -52,7 +52,6 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <img src="icons/colab.png?v=2" alt="colab" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/qiskit.png?v=3" alt="qiskit" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/antigravity.png?v=1" alt="Antigravity" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
-  <img src="icons/obsidian.png?v=2" alt="Obsidian" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
   <img src="icons/GPTpng.png?v=1" alt="ChatGPT" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/claude.png?v=1" alt="Claude" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
@@ -60,9 +59,10 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <img src="icons/aistud.png?v=1" alt="aistud" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/flow.png?v=1" alt="flow" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <br>
+  <img src="icons/obsidian.png?v=2" alt="Obsidian" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/blender.png?v=2" alt="Blender" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/canva.png?v=1" alt="canva" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/figma.png?v=1" alt="figma" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/blender.png?v=2" alt="Blender" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/lightroom.png?v=1" alt="lightroom" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/snapseed.png?v=1" alt="snapseed" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
   <img src="icons/capcut.png?v=1" alt="capcut" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
