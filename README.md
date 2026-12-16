@@ -20,9 +20,9 @@ I'm Abhijith Shaji, a sophomore at DCS CUSAT - Kochi pursuing five year majors i
   <img src="icons/C.png?v=1" alt="C" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/C++.png?v=1" alt="C++" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/java.png?v=1" alt="Java" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
+  <img src="icons/r.png?v=2" alt="R" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/dart.png?v=1" alt="dart" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
   <img src="icons/flutter.png?v=1" alt="flutter" width="40" height="40" style="margin-right:6px; vertical-align:middle;" />
-  <img src="icons/r.png?v=2" alt="R" width="40" height="40" style="margin-right: 6px; border-radius: 20px; vertical-align: middle;" />
   <img src="icons/php.png?v=2" alt="php" width="40" height="40" style="margin-right:6px; border-radius: 20px; vertical-align:middle;" />
   <br>
   <img src="icons/typescript.png?v=1" alt="typescript" width="40" height="40" style="margin-right:6px; vertical-align:middle; border-radius: 20px;" />
